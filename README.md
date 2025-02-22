@@ -15,6 +15,12 @@ serious without serious testing.**
 
 Thanks to stormerxd for contributing [instructions here](https://github.com/ericlinagora/libfprint-CS9711/issues/5#issuecomment-2564730532) .
 
+## Linux mint
+auto install:
+```shell
+curl -o- https://raw.githubusercontent.com/yuvytung/libfprint-CS9711/refs/heads/main/auto_install.deb.sh | bash
+```
+
 ## Nix
 
 ```nix
