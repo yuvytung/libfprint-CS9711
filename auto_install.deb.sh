@@ -6,7 +6,7 @@ sudo apt -y install meson cmake git libglib2.0-dev libgusb-dev libgirepository1.
 mkdir /tmp/build_libfprint
 cd /tmp/build_libfprint || exit
 git clone https://github.com/yuvytung/libfprint-CS9711.git
-meson libfprint-CS9711 libfprint-CS9711/_build
+meson libfprint-CS9711 libfprint-CS9711/_build -Ddrivers=cs9711 -Dudev_rules=disabled -Dudev_hwdb=disabled 
 sudo ninja -C libfprint-CS9711/_build install
 
 
